@@ -3,7 +3,7 @@ Here's a more professional and creatively structured wiki page for your **mynewf
 ```markdown
 # Welcome to the **mynewface** Wiki!
 
-![MyNewFace Logo](https://example.com/logo.png)  <!-- Replace with the actual URL of your logo -->
+![MyNewFace Logo](https://github.com/Bbypepe/mynewface/blob/main/icons8-black-blood-512.png)  <!-- Replace with the actual URL of your logo -->
 
 This wiki serves as the central resource for the **mynewface** project, a cutting-edge face-swapping application developed using **Vue.js** and **Electron**. Here, you’ll find everything you need to understand, use, and contribute to the project.
 
