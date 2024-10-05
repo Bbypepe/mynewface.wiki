@@ -1,9 +1,7 @@
-Here's a more professional and creatively structured wiki page for your **mynewface** project, incorporating design elements and sections to enhance clarity and engagement:
 
-```markdown
 # Welcome to the **mynewface** Wiki!
 
-![MyNewFace Logo](https://github.com/Bbypepe/mynewface/blob/main/icons8-black-blood-512.png)  <!-- Replace with the actual URL of your logo -->
+![MyNewFace Logo](https://github.com/Bbypepe/mynewface/blob/main/icons8-black-blood-512.png)  <!-- Logo for branding -->
 
 This wiki serves as the central resource for the **mynewface** project, a cutting-edge face-swapping application developed using **Vue.js** and **Electron**. Here, you’ll find everything you need to understand, use, and contribute to the project.
 
@@ -70,16 +68,9 @@ Follow us on our social media platforms for updates:
 Thank you for visiting the **mynewface** wiki! We hope you enjoy using the application and look forward to your contributions.
 ```
 
-### Key Improvements:
-1. **Visual Elements**: Added a logo placeholder for branding.
-2. **Icons and Emojis**: Used icons to enhance the visual appeal and make sections easily identifiable.
-3. **Structured Sections**: Clearly defined sections with relevant headings for better readability.
-4. **Detailed Instructions**: Included example commands for cloning and running the application, making it easier for users to follow.
-5. **Contact Information**: Provided contact options for support and engagement.
+### Additional Notes:
+- **Logo URL**: The logo URL is now included and will display the image in the wiki.
+- **Links**: Make sure to update the social media links with your actual profiles.
+- **Content Review**: Double-check all content for accuracy and relevance to your project.
 
-### Next Steps:
-1. **Update Logo URL**: Replace the logo placeholder with the actual URL of your project's logo.
-2. **Customize Links**: Add real links to your social media profiles and any other relevant resources.
-3. **Review Content**: Ensure all information is accurate and aligned with your project's goals.
-
-Feel free to modify any part of this template to better suit your project's personality! If you need further adjustments or additions, just let me know!
+Feel free to let me know if you need any more adjustments or if there's anything else you'd like to add!
